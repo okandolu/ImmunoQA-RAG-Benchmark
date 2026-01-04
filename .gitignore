@@ -1,0 +1,47 @@
+# Environment variables
+.env
+
+
+# Results and outputs
+results/
+non_essential/
+question_d/
+*.csv
+*.json
+
+# Vector stores (can be rebuilt)
+vector_stores/
+
+# Books and documents (large files)
+books/
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model caches
+.cache/
+model_cache/
+
+chunks
